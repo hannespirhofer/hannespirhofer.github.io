@@ -1,0 +1,39 @@
+:root {
+  --theme-color: #6d5efc;
+  --bg: #fafafa;
+  --text: #1f2430;
+  --muted: #6b7280;
+  --card: #ffffff;
+  --border: #e6e8ee;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0f1117; --text: #e6e8ee; --muted: #9aa3b2; --card: #171a23; --border: #262b38; }
+}
+body, .markdown-section { background: var(--bg); color: var(--text); }
+body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; }
+.sidebar { background: var(--card); border-right: 1px solid var(--border); }
+.sidebar .app-name-link, .sidebar ul li a { color: var(--text); }
+.sidebar ul li.active > a { color: var(--theme-color); border-right: 2px solid var(--theme-color); }
+.sidebar .app-name { font-weight: 700; letter-spacing: -0.02em; }
+.markdown-section { max-width: 760px; line-height: 1.75; font-size: 1.05rem; }
+.markdown-section h1 { font-size: 2.2rem; line-height: 1.2; letter-spacing: -0.03em; }
+.markdown-section h2 { border-bottom: none; margin-top: 2.5rem; letter-spacing: -0.02em; }
+.markdown-section a { color: var(--theme-color); }
+.markdown-section blockquote {
+  background: var(--card); border-left: 4px solid var(--theme-color);
+  border-radius: 0 8px 8px 0; color: var(--muted); padding: .8rem 1.2rem;
+}
+.markdown-section pre { border-radius: 10px; }
+.markdown-section code { border-radius: 6px; background: var(--card); border: 1px solid var(--border); color: var(--text); }
+.markdown-section pre > code { border: none; background: transparent; }
+.markdown-section ul.posts { list-style: none; padding: 0; }
+.markdown-section ul.posts li {
+  background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+  padding: 1.1rem 1.3rem; margin: 1rem 0; transition: transform .15s, box-shadow .15s;
+}
+.markdown-section ul.posts li:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.post-meta { color: var(--muted); font-size: .9rem; }
+.tag {
+  display: inline-block; font-size: .78rem; padding: .1rem .6rem; margin-right: .3rem;
+  border-radius: 999px; background: rgba(109,94,252,.12); color: var(--theme-color);
+}

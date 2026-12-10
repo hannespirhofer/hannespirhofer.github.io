@@ -9,7 +9,8 @@
 @media (prefers-color-scheme: dark) {
   :root { --bg: #0f1117; --text: #e6e8ee; --muted: #9aa3b2; --card: #171a23; --border: #262b38; }
 }
-body, .markdown-section { background: var(--bg); color: var(--text); }
+html, body, .content, article.markdown-section { background: var(--bg); }
+body, .markdown-section { color: var(--text); }
 body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; }
 .sidebar { background: var(--card); border-right: 1px solid var(--border); }
 .sidebar .app-name-link, .sidebar ul li a { color: var(--text); }
